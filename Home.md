@@ -13,4 +13,4 @@ Welcome to the nju_ai_21 wiki!
 
 
 # 考研经验帖
-[经（jiao）验(xun) 贴by CSDN豪哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E7%BB%8F%EF%BC%88jiao%EF%BC%89%E9%AA%8C(xun)%20%E8%B4%B4by%20CSDN%E8%B1%AA%E5%93%A5.md)
+[经（jiao）验(xun) 贴 by CSDN豪哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E7%BB%8F%EF%BC%88jiao%EF%BC%89%E9%AA%8C(xun)%20%E8%B4%B4by%20CSDN%E8%B1%AA%E5%93%A5.md)
