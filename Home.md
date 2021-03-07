@@ -18,6 +18,6 @@
 
 [南京大学人工智能学院20-21学年第一学期研究生授课计划](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E9%99%A22020-2021%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%9F%E8%AF%BE%E8%A1%A8%EF%BC%88%E4%BB%A5%E6%AD%A4%E4%BB%BD%E4%B8%BA%E5%87%86%EF%BC%89.pdf)
 # 考研经验帖
-[经（jiao）验(xun) 贴 by CSDN豪哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E7%BB%8F%EF%BC%88jiao%EF%BC%89%E9%AA%8C(xun)%20%E8%B4%B4by%20CSDN%E8%B1%AA%E5%93%A5.md)
+[经（jiao）验(xun) 贴 by豪哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E7%BB%8F%EF%BC%88jiao%EF%BC%89%E9%AA%8C(xun)%20%E8%B4%B4by%20CSDN%E8%B1%AA%E5%93%A5.md)
 
-[2021南大855（人工智能）考研计划一览 by 豪哥](https://blog.csdn.net/weixin_42297855/article/details/102745244)
+[2021南大855（人工智能）考研计划一览 by豪哥](https://blog.csdn.net/weixin_42297855/article/details/102745244)
