@@ -3,6 +3,7 @@ Welcome to the nju_ai_21 wiki!
 22 ai考研大群686411297
 # 去年的wiki
 [20年考研Repo] (https://github.com/nju-kaoyan/nju_ai_20/wiki)
+
 [19年考研Repo](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki)
 
 部分信息可能有用，包括第一年的经验贴，Q&A，19年题目回忆等
