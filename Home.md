@@ -21,3 +21,5 @@
 [经（jiao）验(xun) 贴 by豪哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E7%BB%8F%EF%BC%88jiao%EF%BC%89%E9%AA%8C(xun)%20%E8%B4%B4by%20CSDN%E8%B1%AA%E5%93%A5.md)
 
 [2021南大855（人工智能）考研计划一览 by豪哥](https://blog.csdn.net/weixin_42297855/article/details/102745244)
+
+[初试412分科班考研经验贴by被多分](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E5%88%9D%E8%AF%95412%E5%88%86%E7%A7%91%E7%8F%AD%E8%80%83%E7%A0%94%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E8%A2%AB%E5%A4%9A%E5%88%86.md)
