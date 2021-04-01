@@ -27,3 +27,5 @@
 [考研数学教材测评by肖佬](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E6%95%99%E6%9D%90%E6%B5%8B%E8%AF%84by%E8%82%96%E4%BD%AC.md)
 
 [线上复试流程及问题回答by小妖兽](https://github.com/nju-kaoyan/nju_ai_20/blob/master/20%E7%BA%BF%E4%B8%8A%E5%A4%8D%E8%AF%95%E6%B5%81%E7%A8%8B%E5%8F%8A%E9%97%AE%E9%A2%98%E5%9B%9E%E7%AD%94by%E5%B0%8F%E5%A6%96%E5%85%BD.md)
+
+[面试回忆by豪哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E9%9D%A2%E8%AF%95%E5%9B%9E%E5%BF%86by%E8%B1%AA%E5%93%A5.md)
