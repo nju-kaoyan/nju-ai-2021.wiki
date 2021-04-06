@@ -37,3 +37,5 @@
 [面试回忆by肖佬](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E5%A4%8D%E8%AF%95%E9%9D%A2%E8%AF%95%E7%9A%84%E9%97%AE%E9%A2%98by%E8%82%96%E4%BD%AC.md)
 
 [面试回忆by被多分](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E5%A4%8D%E8%AF%95%E9%9D%A2%E8%AF%95%E7%9A%84%E9%97%AE%E9%A2%98by%E8%A2%AB%E5%A4%9A%E5%88%86.md)
+
+[肖某的初试经验by肖佬](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%82%96%E6%9F%90%E7%9A%84%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C.md)
