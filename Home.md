@@ -31,3 +31,5 @@
 [面试回忆by豪哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E9%9D%A2%E8%AF%95%E5%9B%9E%E5%BF%86by%E8%B1%AA%E5%93%A5.md)
 
 [复试笔试部分会议byAB哥](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E5%A4%8D%E8%AF%95%E7%AC%94%E8%AF%95%E9%A2%98%E7%9B%AE%E5%9B%9E%E5%BF%86byAB.pdf)
+
+[2021年一战南大AI上岸经验贴bysunset](https://blog.csdn.net/qq_45228537/article/details/115448786?utm_source=app&app_version=4.5.8)
