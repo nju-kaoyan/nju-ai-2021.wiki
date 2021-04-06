@@ -34,4 +34,4 @@
 
 [2021年一战南大AI上岸经验贴bysunset](https://blog.csdn.net/qq_45228537/article/details/115448786?utm_source=app&app_version=4.5.8)
 
-[面试回忆by肖佬](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E6%95%99%E6%9D%90%E6%B5%8B%E8%AF%84by%E8%82%96%E4%BD%AC.md)
+[面试回忆by肖佬](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E5%A4%8D%E8%AF%95%E9%9D%A2%E8%AF%95%E7%9A%84%E9%97%AE%E9%A2%98by%E8%82%96%E4%BD%AC.md)
