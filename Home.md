@@ -1,5 +1,5 @@
 
-22 ai考研大群 686411297
+22 ai考研大群 321376107
 # 去年的wiki
 [20年考研Repo](https://github.com/nju-kaoyan/nju_ai_20/wiki)
 
