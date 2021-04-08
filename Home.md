@@ -11,7 +11,7 @@
 [初复试参考资料](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E5%85%B3%E4%BA%8E%E5%88%9D%E8%AF%95%E5%A4%8D%E8%AF%95%E8%B5%84%E6%96%99%E6%96%B9%E9%9D%A2%E5%8F%AF%E4%BB%A5%E5%8F%82%E8%80%83%E7%9A%84%E5%86%85%E5%AE%B9)
 
 [21初试855真题回忆版 by 21ai考研群的小伙伴们](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/2021%20855%E7%9C%9F%E9%A2%98%E5%9B%9E%E5%BF%86.pdf)
-
+[2021南京大学人工智能学院考研学生分布分析](https://github.com/nju-kaoyan/nju-ai-2021/commit/0ee32d6ae86215e169f8277e6748929c622808d3)
 特别感谢：感谢21ai考研群的小伙伴们合作编辑了21初试855真题回忆版，感谢你们的无私奉献。
 # 研究生课表
 [南京大学人工智能学院20-21学年第一学期研究生授课计划](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E9%99%A2--2020-2021%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%9F%E8%AF%BE%E8%A1%A8%EF%BC%88%E7%A1%95%E5%A3%AB%E3%80%81%E5%8D%9A%E5%A3%AB.pdf)
