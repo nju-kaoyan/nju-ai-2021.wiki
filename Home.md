@@ -35,3 +35,5 @@
 [三战教训贴 by CD](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E6%95%99%E8%AE%AD%E8%B4%B4.md)
 
 [跨考教训贴by ZHOU](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%B7%A8%E8%80%83%E6%95%99%E8%AE%AD%E8%B4%B4by%20ZHOU.md)
+
+[教训贴by ab](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E6%95%99%E8%AE%AD%E8%B4%B4by%20%20ab.md)
