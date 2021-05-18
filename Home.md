@@ -26,11 +26,11 @@
 
 [初试412分经验贴by被多分](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E5%88%9D%E8%AF%95412%E5%88%86%E8%80%83%E7%A0%94%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E8%A2%AB%E5%A4%9A%E5%88%86.md)
 
-[考研数学教材测评by肖佬](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E6%95%99%E6%9D%90%E6%B5%8B%E8%AF%84by%E8%82%96%E4%BD%AC.md)
+[考研数学教材测评by肖某](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E6%95%99%E6%9D%90%E6%B5%8B%E8%AF%84by%E8%82%96%E4%BD%AC.md)
 
 [2021年一战南大AI上岸经验贴bysunset](https://blog.csdn.net/qq_45228537/article/details/115448786?utm_source=app&app_version=4.5.8)
 
-[肖某的初试经验by肖佬](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%82%96%E6%9F%90%E7%9A%84%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C.md)
+[肖某的初试经验by肖某](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E8%82%96%E6%9F%90%E7%9A%84%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C.md)
 
 [三战教训贴 by CD](https://github.com/nju-kaoyan/nju-ai-2021/blob/main/%E6%95%99%E8%AE%AD%E8%B4%B4.md)
 
